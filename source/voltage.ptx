@@ -98,10 +98,6 @@ time -= time[0]
 <section>
   <title>Assignment</title>
   <introduction>
-<p>
-  
-</p>
-
 <ol>
   <li><p>Create a wiring diagram of the potentiometer and microcontroller</p></li>
   <li><p>Wire up the potentiometer, read the analog signal using the analog to digital converter on the CPX and plot it on your desktop computer. Remember to record both time and digital output as you rotate the potentiometer <alert> through the full range </alert> and then plot the the digital output as a function of time.</p></li>

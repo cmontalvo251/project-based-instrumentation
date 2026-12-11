@@ -110,19 +110,10 @@ plotting on your Desktop.
 <section>
   <title>Assignment</title>
   <introduction>
-<p>
-This project is similar to the Data Acquisition project only you must use method 2 to save time and button presses to a spreadsheet. My recommendation is to then copy your spreadsheet data into a text file. You must then plot the button presses as a function of time. Remember to add x and y labels to all figures.
-</p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a snippet (5 lines) of your data file in your spreadsheet program - 40%</p></li>
-  <li><p>Include a plot of your button presses with time on the x-axis and button presses on the y-axis (no screenshots) - 40%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with your spreadsheet program open while you press and release the button and the CPX/CPB automatically types into your spreadsheet. Then show yourself plotting the data on your computer - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+    <li>Save button presses (0 or 1) and time while you press the button a few times over the course of 10 seconds. Use Method 2 to save time and button presses to a spreadsheet. Plot the button presses as a function of time. Remember to add x and y labels to all figures.</li>
+    <li>Include a screenshot of your data in your spreadsheet. What spreadsheet program did you use?</li>
+    <li>Film yourself as you press the button down a few times and then show the data automatically enter itself into a spreadsheet. Explain how you imported the spreadsheet data to plot it.</li>
 </ol>
 </introduction>
 </section>

@@ -101,20 +101,11 @@ There is no setup for the Arduino other than making sure the SD card is formatte
 
 <section>
   <title>Assignment</title>
-<p>
-This project is similar to the previous chapters only you must use method 5 to save time and button presses to a text file. You must then plot the button presses as a function of time. Remember to add x and y labels to all figures.
-</p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction with wiring diagram - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a screenshot (entire computer screen) of your SD card open and mounted on your computer with your data file in it - 20%</p></li>
-  <li><p>Include a snippet (5 lines) of your data file - 20%</p></li>
-  <li><p>Include a plot of your button presses with time on the x-axis and button presses on the y-axis (no screenshots) - 40%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with the Serial monitor open as you press a button on the microcontroller if a button exists. Then show yourself removing the SD card and plotting the data on your computer - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+    <li>Save button presses (0 or 1) and time while you press the button a few times over the course of 10 seconds. Use Method 5 to save time and button presses to a flash drive. Plot the button presses as a function of time. Remember to add x and y labels to all figures.</li>
+    <li>Include a wiring diagram of your setup</li>
+    <li>How much space does the txt file take up on your SD card and how big is your SD card?</li>
+    <li>Film yourself as you press the button down a few times and then show how you move the data from the SD card to your computer</li>
 </ol>
 
 </section> 

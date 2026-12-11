@@ -171,23 +171,19 @@ and median values for accelerometer data</url><xref ref="youtube"/>.</p>
   <title>Assignment</title>
   <introduction>
 <p>
-For this assignment you are to build another voltage divider circuit using a photocell and measure the voltage across the photocell using the analog to digital converter on the CPB/CPX. First take 30 seconds of data where you cover the photocell with your hand and also shine a flashlight on it. This will represent the min and max values of Lux as well as the min and max values of the resistance in your photocell. After that you are to run some statistics on the photocell by taking 1000 data points three separate times at three different light levels. The three light levels are low light (hand covered), ambient light (office light or shade light), and high light (flashlight or sunlight). For each set of 1000 data points, create a histogram, compute the mean, median, standard deviation and plot a Gaussian distribution curve on top of the histogram.
+  <ol>
+    <li><p>Build a voltage divider circuit using a photocell and measure the voltage across the photocell using the analog to digital converter on the CPB/CPX and take 30 seconds of data where you cover the photocell with your hand and shine a flashlight on it for part of the 30 seconds</p></li>
+    <li><p>Create a wiring diagram of the circuit above</p></li>
+    <li><p>Film yourself explaining the circuit and then show the digital output change on the screen as you change the light levels from low, medium to high light</p></li>
+    <li><p>Include a photo of your voltage divider circuit with annotations</p></li>
+    <li><p>Take 1000 data points of photocell data while covering the photocell with your hand. Compute the means and standard deviation of Digital Output, Voltage, Resistance and Lux. Also plot Digital Output, Voltage, Resistance and Lux vs. time. In addition, compute your 90% confidence interval. Finally, create a histogram of your data and plot a Gaussian distribution on top of it</p></li>
+    <li><p>Do the same problem above only let the ambient light hit the photocell.</p></li>
+    <li><p>Do the same problem above yet again only this time shine a flashlight on the photocell or expose the photocell to direct sunlight.</p></li>
+    <li><p>To practice calibration, take 100 accelerometer data points while the CPX/CPB is sitting still. Compute the mean, median and mode of your 3 axes and compute the 90% confidence interval of your data set.</p></li>
+    <li><p>Using the mean and standard deviation of your lowest light level, show that the probability of getting a reading greater than the mean plus 1 standard deviation of your low light level data set <m>P(L>\mu+\sigma)</m>=16%.</p></li>
+    <li><p>For two weeks write down how long it takes you to drive to work in the morning and drive home in the afternoon. You need at least 10 data points total for driving. Over two weeks the maximum would be 20 so 10 is reasonable. Compute the mean, median, standard deviation and 95% confidence interval</p></li>
+  </ol>
 </p>
-<ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction with wiring diagram - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a photo of your circuit and write the value of the resistor that is in series with your photocell. Again, the value of the resistor can be whatever you want. Also, explain how you varied the light levels - 10%</p></li>
-  <li><p>Plot voltage, resistance (converted from voltage) and Lux (converted from resistance) of the photocell vs time for your first 30 seconds of data where you randomly vary light conditions. - 20%</p></li>
-  <li><p>Include the mean, median, and standard deviation of all light levels in Lux - 10%</p></li>
-  <li><p>Using the mean, standard deviation and number of samples, compute your 90% confidence interval for your 3 light levels - 10%</p></li>
-  <li><p>Similarly, using the mean and standard deviation of your low light level, compute the probability that you would get a reading greater than the mean plus 1 standard deviation of your low light level data set <m>P(L>\mu+\sigma)</m>. Remember to show your work - 10%</p></li>
-  <li><p>Include 3 histogram plots of low light, ambient light and high light levels in units of Lux. On top of the histogram plot the normal Gaussian distribution to see how close your histogram is to a Gaussian distribution - 20%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with the Plotter open in Mu as you change the light level by putting your hand over the photocell and then shining a light on the photocell. Then show yourself plotting a histogram - Pass/Fail </p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
-</ol>
 </introduction>
 </section>
 </chapter>

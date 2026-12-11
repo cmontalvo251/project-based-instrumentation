@@ -166,20 +166,12 @@ as parsing the file is way easier <xref ref="youtube"/>.
 <section>
   <title>Assignment</title>
   <introduction>
-<p>
-This project is similar to the previous chapters only you must use method 4 to save time and button presses to a text file. You must then plot the button presses as a function of time. Remember to add x and y labels to all figures.
-</p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a screenshot (entire screen) from your phone showing the raw UART output - 20%</p></li>
-  <li><p>Include a snippet (5 lines) of your data file - 20%</p></li>
-  <li><p>Include a plot of your button presses with time on the x-axis and button presses on the y-axis (no screenshots) - 40%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen showing data broadcast to your phone while you press and release the button, then show yourself plotting the data on your computer - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+    <li>Save button presses (0 or 1) and time while you press the button a few times over the course of 10 seconds. Use Method 4 to save time and button presses to your phone. Plot the button presses as a function of time. Remember to add x and y labels to all figures.</li>
+    <li>Iphone or Android?</li>
+    <li>Include a screenshot of the data coming in to your phone</li>
+    <li>Write the ble.name of your specific CPB</li>
+    <li>Film yourself as you press the button down a few times and then save the data from your phone. Show how you moved the data from your phone to your computer.</li>
 </ol>
 </introduction>
 </section>

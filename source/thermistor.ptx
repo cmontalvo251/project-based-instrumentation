@@ -95,22 +95,14 @@ What was interesting was that the time constant for heating up was 62.5 seconds 
 <section>
 <title>Assignment</title>
 <introduction>
-<p>
-For this assignment, you are to change the ambient temperature of the CPX/CPB through heating or cooling and then record time and voltage while waiting for the CPX/CPB to return to ambient temperature. You are to then plot voltage, resistance and temperature as a function of time and then using the graph of temperature (not using a curve fit), estimate <m>T_0</m>, <m>T_f</m>,<m>\sigma</m>,<m>t_s</m> and <m>\tau</m>. Finally, using <xref ref="e_thermistor">equation</xref>, plot the estimate of <m>T(t)</m>.
-</p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Take a picture of you actively heating or actively cooling the CPX/CPB - 10%</p></li>
-  <li><p>Plot the raw voltage and resistance in the thermistor vs time - 20%</p></li>
-  <li><p>Plot your temperature data with time on the x-axis and temperature on the y-axis and overlay your fitted data on top of your measured data. Points will be given based on how well your fit is - 20%</p></li>
-  <li><p>Include a table of your estimated parameters - 20%</p></li>
-  <li><p>Using the time constant you computed, assume you accidentally put your CPX/CPB in the oven at 400F. Simulate your system heating up from room temperatue (25C) to 400F and tell me how long I would have before I destroy my CPX/CPB. Make sure to show your work or you receive no credit - 10%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your screen as you explain how you heated or cooled the CPX/CPB. Then show the thermistor running on your computer with the Serial Monitor open in Mu. Finally plot the regression line over your plotted data on your computer - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+  <li>Heat the CPX/CPB to around 75C and then record time and digital output in the thermistor while the CPX/CPB cools back to ambient temperature. Plot the digital output, voltage, resistance and temperature as a function of time.</li>
+  <li>Cool the CPX/CPB to around 10C and then record time and digital output in the thermistor while the CPX/CPB heats back up to ambient temperature. Plot the digital output, voltage, resistance and temperature as a function of time.</li>
+  <li>Using one of the temperature data sets from above, estimate <m>T_0</m>, <m>T_f</m>,<m>\sigma</m>,<m>t_s</m> and <m>\tau</m>.</li>
+  <li>Using <xref ref="e_thermistor">equation</xref>, plot the estimate of <m>T(t)</m> on top of your measured data</li>
+  <li>Film yourself actively heating or cooling the CPX/CPB and show the temperature rise or fall in the Plotter</li>
+  <li>Assuming a time constant of 150s, assume you accidentally put your CPX/CPB in the oven at 400F. Simulate your system heating up from room temperatue (25C) to 400F. Assuming the CPX/CPB can withstand temperatures up to 85C, how long does the CPX have before it gets damaged. Plot temperature vs time in this scenario</li>
+  <li>Find a servo online and look up the response time. Assume the response time is the settling time. Compute the time constant of the servo</li>
 </ol>
 </introduction>
 </section>

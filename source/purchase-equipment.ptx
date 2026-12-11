@@ -112,7 +112,7 @@ for you to take a look and see the actual hardware as I talk about each piece of
 <introduction>
 <ol>
   <li><p>Purchase the required equipment for your class <alert>The CPX/CPB requires a microUSB cable and that cable must have a data line. Many USB cables are just power and ground.</alert></p></li>
-  <li><p>Using the number of students in your class, compute the probability that at least one MCU will be shipped DOA (dead on arrival) assuming a low (p=1%) failure rate. - 20% </p></li>
+  <li><p>Using the number of students in your class, compute the probability that at least one MCU will be shipped DOA (dead on arrival) assuming a low (p=1%) failure rate </p></li>
   <li><p>Include a video of yourself purchasing the parts for the class or if you already own the device just show the device you already have </p></li>
  </ol>
 </introduction>

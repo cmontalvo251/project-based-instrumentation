@@ -133,8 +133,7 @@ I have an accompanying youtube video where I discuss <url href="https://youtu.be
 <section>
 <title>Assignment</title>
 <introduction>	
-
-</p>
+<p>
 <ol>
   <li><p> Create a system that oscillates and capture data while oscillating. Sample your system at 1, 10 and 100 Hz and plot the raw data at each sampling rate.</p></li>
   <li><p>Using the same system that oscillates, sample data as fast as possible and estimate the initial amplitude, settling time and the period using the graph.</p></li>
@@ -143,6 +142,7 @@ I have an accompanying youtube video where I discuss <url href="https://youtu.be
   <li><p>Using your system above, estimate the Nyquist frequency and Montalvo frequency and comment on whether or not you encountered aliasing in your experiment based on the figures and the Nyquist/Montalvo frequency.</p></li>
   <li><p>Create a video where you force your system to oscillate while you sample the system as fast as possible and show the results in the Plotter.</p></li>
 </ol>
+</p>
 </introduction>
 </section>
 </chapter>
