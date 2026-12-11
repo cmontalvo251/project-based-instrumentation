@@ -116,19 +116,9 @@ You can see that the STEPS counter is set to zero before the infinite while loop
 <section>
   <title>Assignment</title>
   <introduction>
-<p>
-For this assignment you are to run down the hallway while wearing your CPX/CPB and record acceleration. The acceleration signal will then be processed to compute the number of steps you took. While running, be sure to make a note on the number of steps you are taking.
-</p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a photo of your CPX/CPB with its own battery pack or in your pocket as you're walking - 40%</p></li>
-  <li><p>Include a plot of accelerometer data vs time showing stars where the peaks are. In your description be sure to comment on how many steps the code outputted vs how many steps you took during your experiment - 40%</p></li>
-  <li><p>Appendix A - Video Details - Include 2 videos: First, include a cell phone video of your partner placing the system in a pocket and running or walking, then show a video with yourself and your screen as you plot the acceleration vs time with peaks shown on your computer - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+  <li><p>Run down the hallway while wearing your CPX/CPB and record acceleration. While running, be sure to make a note on the number of steps you are taking. Using the acceleration curve, count the peaks to estimate the number of steps you took and compare that to the steps you counted manually. Plot the acceleration data with stars at the peaks to denote steps. </p></li>
+  <li>Try and make the pedometer count steps on the CPX itself and film yourself as you <q>pretend</q> to walk and show the Serial monitor increase the number of steps as you <q>walk</q>. Include your code to get this to work. </li>
 </ol>
 </introduction>
 </section>

@@ -339,44 +339,17 @@ overview Youtube video</url> if you'd like to learn more about Control Theory <x
 <section>
   <title>Assignment</title>
   <introduction>
-<p>
-This servo project can be split into 2 projects at your instructors discretion. The first part involves learning how to rotate the servo and then calibrating the servo so that degrees of rotation can be related to PWM in microseconds while the second part deals with feedback control. In part 1 ensure that you can rotate the servo and then experimentally determine the minimum and maximum PWM signal you can send to the servo before it stops rotating anymore. Then create a calibration equation and plot with degrees on the x-axis and PWM on the y-axis. Take at least 10 data points for your calibration equation and use a protractor on your computer screen to obtain angle in degrees of your servo. Your calibration equation needs to be linear. I'm also asking you to simulate a first order system to look at a simple feedback control problem. In part 2 you are to use the angle obtained by the accelerometer to feedback to the servo using proportional control. You are to do this for a <m>k_p</m> value of 1 and 2. In addition, you are to simulate the second order system above for 10 seconds with varying values of <m>k_p</m> and plotting the results. <alert>Note, for this lab, once you have the minimum and maximum values of your servo, you need to add a saturation filter into your code so that the value sent to your servo is always within these bounds. Otherwise you could damage or even break your servo.</alert>
-</p>
-  </introduction>
-
-<subsection>
-<title>Part 1</title>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction with wiring diagram - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include 2 photos of your servo with one photo rotated to the maximum and the other photo rotated to the minimum degrees. Also, include a screenshot (entire computer screen) of Mu showing the PWM pulse in the serial monitor for both rotations. - 10%</p></li>
-  <li><p>Report the minimum and maximum values of your servo in a table. Be sure to report the PWM signals in milliSeconds as well as the angle of the servo in degrees. - 10%</p></li>
-  <li><p>Include your raw calibration data with PWM signal in one column and degrees in the other column - 10%</p></li>
-  <li><p>Include a Figure of your calibration data plotted with your trend line on top. Put your <m>r^2</m> value in the title of the plot - 20%</p></li>
-  <li><p>Write your regression equation as (<em>servo_pulse = m*servo_angle + b</em>) being sure to replace m and b with your actual values. Remember to round to appropriate significant figures - 10%</p></li>
-  <li><p>Using your calibration equation imbedded in your Mu code, compute the pulse required to rotate your servo to 90 degrees. Report on how close it is to 1.5 ms. Include a photo of your servo rotated to 90 degrees and a screenshot (entire computer screen) of your calibration equation placed into Mu with your pulse value in the Serial monitor. The code must also show your saturation filter as well - 10%</p></li>
-  <li><p>Simulate the first order system in Equation <xref ref="e_first-order"/> for 10 seconds with <m>k_p=1</m> and <m>k_p=10</m> for a <m>u_c=20 m/s</m>. Plot <m>u</m> vs time for both values of proportional gain. - 10%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with the Serial monitor open in Mu as you rotate the servo from 0 to roughly 180 degrees. Then show yourself plotting the regression line on top of your data on your laptop - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to rotate servo and code used to plot data in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
-</ol>
-</subsection>
-
-<subsection>
-<title>Part 2</title>
-<ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include an annotated photo of your circuit showing the accelerometer, wiring, and servo. - 20%</p></li>
-  <li><p>Include a photo of your CPX rotated to 45 degrees and your servo rotated with <m>k_p=1</m> and <m>k_p=2</m>. Have your servo held up to your protractor when rotated so readers can see the angle at which your servo is rotated. - 40%</p></li>
+  <li><p>Experimentally determine the minimum and maximum PWM pulse that can be sent to the servo before it stops moving. Include photos of your servo at both minimum and maximum extents</p></li>
+  <li><p>Move your servo from the minimum to the maximum position and record the corresponding PWM signals and angles using a protractor. Include a Figure of your calibration data plotted with your trend line on top. Put your <m>r^2</m> value in the title of the plot. Write your regression equation as (<em>servo_pulse = m*servo_angle + b</em>) being sure to replace m and b with your actual values. Remember to round to appropriate significant figures</p></li>
+  <li><p>Using the calibration equation imbedded in your Mu code, compute the pulse required to rotate your servo to 90 degrees. Report on how close it is to 1.5 ms. Include a photo of your servo rotated to 90 degrees and a screenshot (entire computer screen) of your calibration equation placed into Mu with your pulse value in the Serial monitor.</p></li>
+  <li><p>Simulate the first order system in Equation <xref ref="e_first-order"/> for 10 seconds with <m>k_p=1</m> and <m>k_p=10</m> for a <m>u_c=20 m/s</m>. Plot <m>u</m> vs time for both values of proportional gain.</p></li>
+  <li><p>Film yourself and your entire screen with the Serial monitor open in Mu as you rotate the servo from 0 to roughly 180 degrees. Explain your minimum and maximum PWM values in the video</p></li>
+  <li><p>Using the accelerometer, compute the angle of the CPX and feed that to the servo. Experiment with different values of <m>k_p</m> and comment on the results</p></li>
+  <li><p>Include a photo of your CPX rotated to 45 degrees and your servo rotated with <m>k_p=1</m> and <m>k_p=2</m>. What are the angles of the servo for both values of <m>k_p</m></p></li>
   <li><p>Simulate the second order system in Equation <xref ref="e_second-order"/> for 10 seconds with <m>k_p=-1</m> and <m>k_p=-10</m> for a <m>\theta_c=45^o</m>. Plot <m>\theta</m> vs time for both values of proportional gain. - 20%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with the Serial monitor open in Mu as you rotate the CPX/CPB +/-45 degrees and also showing the servo rotate IN SYNC (+/-45 degrees) with your CPX/CPB. - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to rotate servo as well as simulation code in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+  <li><p>Film yourself and your entire screen with the Serial monitor open in Mu as you rotate the CPX/CPB +/-45 degrees and also show the servo rotate IN SYNC (+/-45 degrees) with your CPX/CPB</p></li>
 </ol>
-</subsection>
+</introduction>
 </section>
 </chapter>
