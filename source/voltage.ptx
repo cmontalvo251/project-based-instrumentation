@@ -99,23 +99,21 @@ time -= time[0]
   <title>Assignment</title>
   <introduction>
 <p>
-  Your assignment for this lab is wire up the potentiometer, read the analog signal using the analog to digital converter on the CPX and plot it on your desktop computer. Remember to record both time and digital output as you rotate the potentiometer <alert> through the full range </alert> and then plot that as a function of time. Specific requirements are shown below.
+  
 </p>
 
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction with wiring diagram - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a photo of your circuit showing the potentiometer wired up to an analog pin on your CPX/CPB - 10%</p></li>
-  <li><p>Include a screenshot (entire computer screen) of Mu with the Plotter open showing the digital output of the potentiometer. The code in Mu also needs to also show the same analog pin as your potentiometer. - 10%</p></li>
-  <li><p>Based on the digital output from the potentiometer, compute the minimum and maximum voltage across the potentiometer. - 10%</p></li>
-  <li><p>Relate the voltage across your potentiometer to angle of the potentiometer in degrees and plot degrees on the x-axis and voltage across the potentiometer on the y-axis. Be sure to include the equation relating angle to voltage - 10%</p></li>
-  <li><p>Plot your digital output (raw potentiometer analog value) vs time <alert> make sure to rotate the potentiometer through the full range as when you take data </alert> - 10%</p></li>
-  <li><p>Then convert your digital output (Do) to voltage and plot that vs time - 10%</p></li>
-  <li><p>Finally convert your voltage to angle in degrees and plot that vs time - 20%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen with the Plotter open in Mu as you rotate the potentiometer from it's maximum to minimum position. Then show yourself plotting the raw data on your computer - Pass/Faill </p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+  <li><p>Create a wiring diagram of the potentiometer and microcontroller</p></li>
+  <li><p>Wire up the potentiometer, read the analog signal using the analog to digital converter on the CPX and plot it on your desktop computer. Remember to record both time and digital output as you rotate the potentiometer <alert> through the full range </alert> and then plot the the digital output as a function of time.</p></li>
+  <li><p>Based on the digital output from the potentiometer, compute the minimum and maximum voltage across the potentiometer.</p></li>
+  <li><p>Relate the voltage across your potentiometer to angle of the potentiometer in degrees and plot degrees on the x-axis and voltage across the potentiometer on the y-axis. Be sure to include the equation relating angle to voltage</p></li>
+  <li><p>Convert the digital output to voltage and plot that vs time</p></li>
+  <li><p>Convert your voltage to angle in degrees and plot that vs time</p></li>
+  <li><p>Create a video where you film yourself and your screen as you rotate the potentiometer and show the voltage changing on your screen.</p></li>
+  <li><p>Assume you have a linear potentiometer where <m>d_{min}=3cm,V_{min}=0.05V</m> and <m>d_{max}=10cm,V_{max}=3.2V</m>. Compute the voltage across the potentiometer at <m>V=1.8V</m></p></li>
+  <li><p>Off Grid datalogging - Assume you have an 18V solar panel connected to a charge controller. Assume you're trying to measure the voltage from the solar panel with a voltage divider. Let the total impedance be <m>2 k\Omega</m>. Compute <m>R_1</m> and <m>R_2</m> making sure to scale the 18V down to 3.3V so it doesn't damage the CPX/CPB.</p></li>
+  <li><p>For the problem above, assume the voltage from the solar panel is <m>V=3.65V</m>. Compute the Digital output from the ADC and then compute the voltage back from the digital output. Compute the absolute and percent error between the measured voltage and the actual voltage.</p></li>
+  <li><p>Convert your first name to ASCII and check with hexdump tool. Convert your ASCII numbers to binary then include the unicode value for your favourite emojis </p></li>
 </ol>
 </introduction>
 </section>

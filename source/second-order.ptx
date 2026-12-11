@@ -133,23 +133,15 @@ I have an accompanying youtube video where I discuss <url href="https://youtu.be
 <section>
 <title>Assignment</title>
 <introduction>	
-<p>
-For this assignment you are to create a system that oscillates and capture data while oscillating. You are to sample the system at 1, 10 and 100 Hz and plot the shifted and cleaned data for all 3 sample rates on the same graph. For the data sampled at 100 Hz you are then to estimate the initial amplitude, the settling time and the period using the graph. Then compute the natural frequency and damping ratio. Finally, using <xref ref="e_secondorder">equation</xref>, plot the amplitude as a function of time on top of your 100hz sampled data. <alert>Note, if you decide to make a pendulum you must ensure that the CPX/CPB does not spin when oscillating otherwise you won't be able to use your acceleration data easily.</alert>
+
 </p>
 <ol>
-  <li><p>Title page with name,title and date - 5%</p></li>
-  <li><p>Introduction - 5%</p></li>
-  <li><p>All figures must have appropriate annotations, figure captions, figure labels and a paragraph of supporting text - 10%</p></li>
-  <li><p>Include a photo of your experiment and explain the state that you are measuring - 10%</p></li>
-  <li><p>Plot the results of your data (make sure to connect your data points) vs time for all 3 sampling frequencies (1,10, 100Hz) and include a legend - 10%</p></li>
-  <li><p>Include a table of your estimated parameters as well as the natural frequency and damping ratio - 20%</p></li>
-  <li><p>Plot your measured data sampled at 100hz with your fitted equation on top - 20%</p></li>
-  <li><p>Based on your results and your computed natural frequency, comment on the Nyquist frequency and the Montalvo frequency of your system and whether or not you encountered aliasing in your experiment based on the figures and the Nyquist/Montalvo frequency - 10%</p></li>
-  <li><p>Using the natural frequency and damping ratio you computed, simulate your system for an initial amplitude of 1 for two times the settling time. - 10%</p></li>
-  <li><p>Appendix A - Video Details - Film yourself and your entire screen showing the camera the experiment you used to create oscillations in the accelerometer. Then plot your accelerometer data and show the regression line fit over your oscillations - Pass/Fail</p></li>
-  <li><p>Appendix B - Code used to take data and code used to plot in plain text (no screenshots) - Pass/Fail</p></li>
-  <li><p>Appendix C - Screenshot of Excel or Sheets if applicable - Pass/Fail </p></li>
-  <li><p><alert>If you are asked to fix something in the Appendices such as missing content in your video or screenshots of your code, you will lose 10% of your grade everytime you submit an update after the deadline.</alert></p></li>
+  <li><p> Create a system that oscillates and capture data while oscillating. Sample your system at 1, 10 and 100 Hz and plot the raw data at each sampling rate.</p></li>
+  <li><p>Using the same system that oscillates, sample data as fast as possible and estimate the initial amplitude, settling time and the period using the graph.</p></li>
+  <li><p>Using the system above, compute the natural frequency and damping ratio</p></li>
+  <li><p>Using the system above use <xref ref="e_secondorder">equation</xref> to plot the amplitude as a function of time on top of your sampled data.</p></li>
+  <li><p>Using your system above, estimate the Nyquist frequency and Montalvo frequency and comment on whether or not you encountered aliasing in your experiment based on the figures and the Nyquist/Montalvo frequency.</p></li>
+  <li><p>Create a video where you force your system to oscillate while you sample the system as fast as possible and show the results in the Plotter.</p></li>
 </ol>
 </introduction>
 </section>

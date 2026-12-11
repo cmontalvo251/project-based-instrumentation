@@ -378,4 +378,18 @@
 <title>Extra Help</title>
 <p>I have a youtube tutorial on <url href="https://www.youtube.com/watch?v=l4JhueUcw4U">how to create an airplane in Blender</url> which you could easily adapt to anything else if you're having trouble making 3D objects. I similarly, have a tutorial on <url href="https://youtu.be/G-vQ3v1j7ZU">creating BDDs and IBDs in DrawIO</url> I also have a youtube tutorial where I <url href="https://www.youtube.com/watch?v=FSF-TeceGQ8">create a psuedo code flow chart</url> just like the chart in this chapter. Finally, I have another youtube tutorial on <url href="https://www.youtube.com/watch?v=xZ-j7GbpLV0">how to make a simple circuit in Cirkit Designer</url><xref ref="youtube"/>.</p>
 </section>
+
+<section> 
+  <title> Assignments</title>
+  <p>To practice making BDD and IBDs try making BDDs and IBDs for the following systems. You can use DrawIO to create these diagrams.</p>
+
+  <ol>
+  <li><p>Coffee Maker</p></li>
+  <li><p>Home Security System</p></li>
+  <li><p>Weather Station</p></li>
+  <li><p>Automatic Vacuum Robot</p></li>
+  <li><p>Boombox</p></li>
+  </ol>
+
+  </section>
 </chapter>
