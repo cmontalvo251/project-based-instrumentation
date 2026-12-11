@@ -97,7 +97,7 @@ I explain the process of substracting off bias in this <url href="https://www.yo
   <li><p>Compute the maximum windspeed that the CPX can read from the pitot probe</p></li>
   <li><p>Include a plot of the raw analog signal vs time that clearly shows when the fan is on and off</p></li>
   <li><p>Convert your raw signal to windspeed and filter your signal using an offline complementary filter. Plot both unfiltered and filtered windspeed on the same plot and include a legend. Make sure you add the saturation filter to prevent a negative in the square root</p></li>
-  <li><p>The data sheet also suggests that you use a <m>470~pF</m> capacitor to filter the output. Assume the total impedance of your resistors is <m>2~k\Omega</m>. Draw a picture and compute the cutoff frequency</p></li>
+  <li><p>The data sheet also suggests that you use a <m>470~pF</m> capacitor to filter the output. Select two resistors for a low pass filter such that the DC Gain would be equal to 1. Assume the total impedance of your resistors <m>R_1+R_2=2~k\Omega</m>. Draw a picture and compute the cutoff frequency.</p></li>
 </ol>
 </introduction>
 </section>
